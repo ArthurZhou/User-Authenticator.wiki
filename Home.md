@@ -9,6 +9,8 @@ Welcome to the User-Authenticator wiki!
 
 [What's this](https://github.com/ArthurZhou/User-Authenticator/wiki/What's-this%3F)
 
+[Design doc](https://github.com/ArthurZhou/User-Authenticator/wiki/designdoc)
+
 ## 中文
 [安装](https://github.com/ArthurZhou/User-Authenticator/wiki/Installations)
 
@@ -17,3 +19,5 @@ Welcome to the User-Authenticator wiki!
 [源](https://github.com/ArthurZhou/User-Authenticator/wiki/Source)
 
 [了解一些代码的作用](https://github.com/ArthurZhou/User-Authenticator/wiki/What's-this%3F)
+
+[设计文档](https://github.com/ArthurZhou/User-Authenticator/wiki/designdoc)
