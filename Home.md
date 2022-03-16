@@ -1,6 +1,8 @@
 Welcome to the User-Authenticator wiki!
 
 ## English
+[Installations](https://github.com/ArthurZhou/User-Authenticator/wiki/Installations)
+
 [Tasks](https://github.com/ArthurZhou/User-Authenticator/wiki/Tasks)
 
 [Source](https://github.com/ArthurZhou/User-Authenticator/wiki/Source)
@@ -8,6 +10,8 @@ Welcome to the User-Authenticator wiki!
 [What's this](https://github.com/ArthurZhou/User-Authenticator/wiki/What's-this%3F)
 
 ## 中文
+[安装](https://github.com/ArthurZhou/User-Authenticator/wiki/Installations)
+
 [任务](https://github.com/ArthurZhou/User-Authenticator/wiki/Tasks)
 
 [源](https://github.com/ArthurZhou/User-Authenticator/wiki/Source)
